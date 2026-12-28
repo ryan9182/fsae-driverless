@@ -94,7 +94,6 @@ class PointPillars(nn.Module):
         )
 
     # The forward pass of our model. Basically push the data through the above architecture in a certain way
-    # I'm not gonna explain what everything does because that would be paragraphs but you should look it up
     def forward(self, x):
         x = self.mini_point_net(x)
         x = torch.max(x, dim=3, keepdim=True).values
