@@ -38,5 +38,5 @@ These are selected parts. The full stack is in the team's private repo.
 
 ## Contact
 
-Ryan Schoffstall, Electrical Engineering, Virginia Tech
-rschoffstall16@vt.edu
+Ryan Schoffstall, Computer Engineering, Virginia Tech
+ryan.schoffstall@outlook.com
