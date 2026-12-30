@@ -25,14 +25,6 @@ Settings can be changed when you start it:
 python3 midline_follower.py --ros-args -p target_speed:=6.0 -p min_speed:=3.0
 ```
 
-### FSDS 2.2.0 needs a small fix
-
-The 2.2.0 bridge sends the track once at startup and does not save it, so a node that starts later never gets the cones. Newer FSDS code fixes this. On 2.2.0, change this line in `airsim_ros_wrapper.cpp` and rebuild the bridge:
-
-```cpp
-track_pub = nh_->create_publisher<fs_msgs::msg::Track>("testing_only/track", rclcpp::QoS(10).transient_local());
-```
-
 ## Limitations
 
 - It needs every cone before it starts, so it cannot drive a track it has not seen.
